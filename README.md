@@ -24,7 +24,7 @@ A simple Ruby on Rails chat application built with Hotwire and TailwindCSS.
 
 ## 🛠️ Setup Instructions
 
-### 1. Clone the repository
+1. Clone the repository
 
 ```bash
 git clone https://github.com/hakkajoe/chat_app.git
