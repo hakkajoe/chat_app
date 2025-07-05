@@ -15,8 +15,6 @@ A simple Ruby on Rails chat application built with Hotwire and TailwindCSS.
 
 - Ruby 3.4.4
 - Rails 7
-- Node.js (any modern version)
-- Yarn
 - PostgreSQL (locally installed and running)
 - Bundler
 
