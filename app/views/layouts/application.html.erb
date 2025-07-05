@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title><%= content_for(:title) || "Chat App" %></title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <%= csrf_meta_tags %>
+    <%= csp_meta_tag %>
+
+    <%= yield :head %>
+
+    <link rel="icon" href="/icon.png" type="image/png">
+    <link rel="icon" href="/icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/icon.png">
+
+    <%= stylesheet_link_tag "tailwind", "data-turbo-track": "reload" %>
+  </head>
+
+  <body style="background-color: limegreen; padding: 40px;">
+    <div style="background-color: white; max-width: 600px; margin: auto; padding: 20px; box-shadow: 0 0 5px rgba(0,0,0,0.1); border-radius: 8px;">
+      <%= render "shared/navbar" %>
+
+      <main>
+        <%= yield %>
+      </main>
+    </div>
+  </body>
+</html>

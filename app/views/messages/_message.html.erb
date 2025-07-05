@@ -1,0 +1,7 @@
+<div class="mb-2 p-2 bg-gray-50 rounded-md shadow-sm">
+  <p>
+    <strong class="text-blue-600 font-semibold"><%= message.user.display_name %>:</strong>
+    <span><%= message.content %></span>
+  </p>
+  <small class="text-gray-400 text-sm"><%= time_ago_in_words(message.created_at) %> ago</small>
+</div>
