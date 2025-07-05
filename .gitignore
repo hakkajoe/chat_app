@@ -86,3 +86,6 @@ Thumbs.db
 # Ignore database files for SQLite if any
 /db/*.sqlite3
 /db/*.sqlite3-journal
+
+.kamal/secrets
+AzureCLI.msi
