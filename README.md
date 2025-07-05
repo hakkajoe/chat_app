@@ -29,33 +29,24 @@ A simple Ruby on Rails chat application built with Hotwire and TailwindCSS.
 ```bash
 git clone https://github.com/hakkajoe/chat_app.git
 cd chat_app
+```
+
 2. Install Ruby gems
-bash
-Copy
-Edit
+```bash
 bundle install
-3. Install JavaScript dependencies
-bash
-Copy
-Edit
-yarn install
-4. Set up the database
+```
+
+3. Set up the database
 Make sure PostgreSQL is running locally, then run:
 
-bash
-Copy
-Edit
+```bash
 rails db:setup
 This creates the database, runs migrations, and loads seeds (if any).
+```
 
 5. Run the app locally
-bash
-Copy
-Edit
+```bash
 bin/dev
-This will start the Rails server (and asset watchers). The app will be available at:
+```
 
-arduino
-Copy
-Edit
-http://localhost:3000
+This will start the Rails server (and asset watchers). The app will be available at http://localhost:3000
