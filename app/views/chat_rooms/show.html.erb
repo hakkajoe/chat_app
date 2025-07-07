@@ -1,6 +1,6 @@
 <h2 class="text-2xl font-bold mb-4"><%= @chat_room.name %></h2>
 
-<div id="messages" data-controller="scroll"
+<div id="messages" data-controller="auto-scroll"
      class="mb-6 max-h-[400px] overflow-y-auto space-y-3 bg-white p-4 rounded shadow">
   <%= turbo_frame_tag "messages" do %>
     <%= render @chat_room.messages.includes(:user) %>
